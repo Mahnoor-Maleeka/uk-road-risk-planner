@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/components/auditlabtab.tsx","./src/components/maptab.tsx","./src/components/patternstab.tsx","./src/components/scorertab.tsx","./src/utils/scoring.ts"],"version":"5.8.3"}
